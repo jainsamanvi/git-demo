@@ -1,0 +1,2 @@
+git config --global user.name jainsamanvi
+git config --global user.email jainsamanvi009@gmail.com
